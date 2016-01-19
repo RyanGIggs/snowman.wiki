@@ -1,2 +1,2 @@
-## Welcome to the snowman wiki!
+## Welcome to the EternalSnowman wiki!
 
